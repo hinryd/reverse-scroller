@@ -21,6 +21,8 @@ The program has no console window. Look for its icon in the Windows tray:
 - **Right-click:** open the menu with the current checked state and Exit.
 - **Scroll strength:** choose 0.25×–3.00× in 0.25× steps; the selection is saved
   in `%APPDATA%\reverse-scroll\strength.txt`.
+- **Start with Windows:** toggle per-user login startup without administrator
+  access.
 - **Exit:** removes the mouse hook and tray icon.
 
 ## How it works
