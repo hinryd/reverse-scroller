@@ -40,7 +40,8 @@ jobs:
           if (-not (Test-Path $exe)) {
             throw "Release executable not found: $exe"
           }
-          Compress-Archive -Path $exe, README.md -DestinationPath reverse-scroll-windows-x86_64.zip -Force
+          Copy-Item assets/lucide/LICENSE LICENSE-LUCIDE.txt
+          Compress-Archive -Path $exe, README.md, LICENSE-LUCIDE.txt -DestinationPath reverse-scroll-windows-x86_64.zip -Force
 
       - name: Upload release archive
         uses: actions/upload-artifact@v4
